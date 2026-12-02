@@ -1,4 +1,11 @@
 <a name="unreleased"></a>
+## [1.4.5](https://github.com/JorgeReus/aws-sso-creds/compare/1.4.4...1.4.5) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump the go-dependencies group with 7 updates ([bcf0557](https://github.com/JorgeReus/aws-sso-creds/commit/bcf055714d30d0e92cbeffdbe36ee44646486b35))
+
 ## [1.4.4](https://github.com/JorgeReus/aws-sso-creds/compare/1.4.3...1.4.4) (2026-08-20)
 
 
