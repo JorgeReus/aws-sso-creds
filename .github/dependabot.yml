@@ -9,22 +9,9 @@ updates:
       include: "scope"
     open-pull-requests-limit: 4
     groups:
-      aws-sdk:
+      go-dependencies:
         patterns:
-          - "github.com/aws/aws-sdk-go-v2*"
-          - "github.com/aws/smithy-go"
-      charmbracelet:
-        patterns:
-          - "github.com/charmbracelet/*"
-          - "github.com/muesli/*"
-      other:
-        patterns:
-          - "github.com/go-playground/validator/v10"
-          - "golang.org/x/text"
-          - "gopkg.in/ini.v1"
-      cobra:
-        patterns:
-          - "github.com/spf13/*"
+          - "*"
       go-security:
         applies-to: security-updates
         patterns:
