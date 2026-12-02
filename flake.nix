@@ -44,7 +44,7 @@
             inherit version;
             src = ./.;
             subPackages = [ "." ];
-            vendorHash = "sha256-k705PCMEg5Iifu0OYd9DYzIKFUneZbL2R42unnr8m34=";
+            vendorHash = "sha256-LVEo3TLPz24/3uMNoZjuItV9FmH7MgbWx6Y4LnWEbtQ=";
             ldflags = [
               "-s"
               "-w"
